@@ -1,4 +1,5 @@
 import {pageCopies} from '../lib/pageContent.js';
+import { LinkedText } from '../components/Inline.js';
 import { Section, Container } from '@yukti/ui';
 import { Seo } from '../lib/Seo.js';
 
@@ -30,7 +31,7 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
           <h1>{c.title}</h1>
           <div className="prose muted">
             {c.body.map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}><LinkedText text={p} /></p>
             ))}
           </div>
         </Container>
