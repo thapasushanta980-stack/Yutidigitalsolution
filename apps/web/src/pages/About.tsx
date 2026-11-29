@@ -4,6 +4,7 @@ import { Section, Container, Button } from '@yukti/ui';
 import { Stagger } from '../components/Stagger.js';
 import { Seo } from '../lib/Seo.js';
 import { SectionHeader } from '../components/SectionHeader.js';
+import { LinkedText } from '../components/Inline.js';
 import { QueryState } from '../components/QueryState.js';
 import { useTeam, useValues } from '../lib/queries.js';
 import { Stats } from '../components/Stats.js';
@@ -25,7 +26,7 @@ export default function About() {
             as="h1"
             eyebrow={pageCopy.field3}
             title={pageCopy.field4}
-            intro={pageCopy.field5}
+            intro={<LinkedText text={pageCopy.field5} />}
           />
         </Container>
       </Section>
@@ -44,9 +45,9 @@ export default function About() {
             <SectionHeader eyebrow={pageCopy.field6} title={pageCopy.field7} />
             <div className="prose muted">
               <p className="dropcap">
-                {pageCopy.field8}</p>
+                <LinkedText text={pageCopy.field8} /></p>
               <p>
-                {pageCopy.field9}</p>
+                <LinkedText text={pageCopy.field9} /></p>
             </div>
           </div>
         </Container>
