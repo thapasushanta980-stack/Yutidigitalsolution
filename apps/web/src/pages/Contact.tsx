@@ -2,6 +2,7 @@ import {contactCopy} from '../lib/pageContent.js';
 import { Section, Container } from '@yukti/ui';
 import { Seo } from '../lib/Seo.js';
 import { SectionHeader } from '../components/SectionHeader.js';
+import { LinkedText } from '../components/Inline.js';
 import { CalBooking } from '../components/CalBooking.js';
 import { useSiteSettings } from '../lib/queries.js';
 
@@ -28,7 +29,7 @@ export default function Contact() {
       <CalBooking
         eyebrow={contactCopy.copy3}
         title={contactCopy.copy4}
-        intro={contactCopy.copy5}
+        intro={<LinkedText text={contactCopy.copy5} />}
         tone="alt"
         headingAs="h1"
         className="page-top"
@@ -41,7 +42,7 @@ export default function Contact() {
               <SectionHeader
                 eyebrow={contactCopy.copy6}
                 title={contactCopy.copy7}
-                intro={contactCopy.copy8}
+                intro={<LinkedText text={contactCopy.copy8} />}
               />
               <ul className="prose muted" style={{ listStyle: 'none', padding: 0 }}>
                 {settings?.email && (
