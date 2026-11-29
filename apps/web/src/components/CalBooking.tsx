@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Section, Container, Button } from '@yukti/ui';
 import { SectionHeader } from './SectionHeader.js';
 import { siteSettings } from '../lib/siteContent.js';
@@ -13,7 +13,7 @@ const CAL_URL = `https://cal.com/${CAL_LINK}`;
 interface Props {
   eyebrow?: string;
   title?: string;
-  intro?: string;
+  intro?: ReactNode;
   tone?: 'paper' | 'alt';
   /** h1 when the booking section opens the page. */
   headingAs?: 'h1' | 'h2';

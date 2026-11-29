@@ -4,6 +4,7 @@ import { Section, Container } from '@yukti/ui';
 import { Stagger } from '../components/Stagger.js';
 import { Seo } from '../lib/Seo.js';
 import { SectionHeader } from '../components/SectionHeader.js';
+import { LinkedText } from '../components/Inline.js';
 import { CalBooking } from '../components/CalBooking.js';
 import { ServiceCard } from '../components/Cards.js';
 import { QueryState } from '../components/QueryState.js';
@@ -24,7 +25,7 @@ export default function Services() {
             as="h1"
             eyebrow={pageCopy.field3}
             title={pageCopy.field4}
-            intro={pageCopy.field5}
+            intro={<LinkedText text={pageCopy.field5} />}
           />
         </Container>
       </Section>
@@ -39,7 +40,7 @@ export default function Services() {
       </Section>
       <CalBooking
         title={pageCopy.field6}
-        intro={pageCopy.field7}
+        intro={<LinkedText text={pageCopy.field7} />}
       />
     </>
   );

@@ -20,7 +20,11 @@
       "copy6": "Contact section label",
       "copy7": "Contact heading",
       "copy8": "Contact introduction"
-    }
+    },
+    "linkFields": [
+      "copy5",
+      "copy8"
+    ]
   },
   "home": {
     "label": "Home",
@@ -73,7 +77,11 @@
       "field21": "title \u00b7 The people behind Yukti.",
       "heroHeadline": "heroHeadline",
       "heroKicker": "heroKicker"
-    }
+    },
+    "linkFields": [
+      "field3",
+      "field13"
+    ]
   },
   "about": {
     "label": "About",
@@ -112,7 +120,12 @@
       "field14": "emptyMessage \u00b7 Team profiles will appear here.",
       "field15": "title \u00b7 Let's build measurable growth together.",
       "field16": "Text \u00b7 Get Your Free Growth Audit"
-    }
+    },
+    "linkFields": [
+      "field5",
+      "field8",
+      "field9"
+    ]
   },
   "services": {
     "label": "Services",
@@ -133,7 +146,11 @@
       "field5": "intro \u00b7 Strategy, creative, technology and performance marketing, integrated to com",
       "field6": "title \u00b7 Not sure which service fits?",
       "field7": "intro \u00b7 Book a free 30-minute call and we'll recommend the right mix for your goals"
-    }
+    },
+    "linkFields": [
+      "field5",
+      "field7"
+    ]
   },
   "service-detail": {
     "label": "ServiceDetail",
@@ -291,7 +308,12 @@
       "field9": "eyebrow \u00b7 Make the most of your call",
       "field10": "title \u00b7 Bring your biggest growth question.",
       "field11": "intro \u00b7 We\u2019ll use the conversation to understand your goals, look at where you are "
-    }
+    },
+    "linkFields": [
+      "field5",
+      "field8",
+      "field11"
+    ]
   },
   "privacy": {
     "label": "Privacy (unreviewed legal copy)",
@@ -306,7 +328,12 @@
       "paragraph1": "paragraph1",
       "paragraph2": "paragraph2",
       "paragraph3": "paragraph3"
-    }
+    },
+    "linkFields": [
+      "paragraph1",
+      "paragraph2",
+      "paragraph3"
+    ]
   },
   "terms": {
     "label": "Terms (unreviewed legal copy)",
@@ -319,7 +346,11 @@
       "title": "title",
       "paragraph1": "paragraph1",
       "paragraph2": "paragraph2"
-    }
+    },
+    "linkFields": [
+      "paragraph1",
+      "paragraph2"
+    ]
   },
   "collection-clients": {
     "label": "Content \u00b7 clients",

@@ -4,6 +4,7 @@ import { Clapperboard, Smartphone, Tv } from 'lucide-react';
 import { useLayoutEffect, useState } from 'react';
 import { Section, Container, Button } from '@yukti/ui';
 import { ChannelPlayer } from '../components/ChannelPlayer.js';
+import { LinkedText } from '../components/Inline.js';
 import { heroVideos, team } from '../lib/siteContent.js';
 import { HeroVideo } from '../components/HeroVideo.js';
 import { Seo, organizationJsonLd } from '../lib/Seo.js';
@@ -70,7 +71,7 @@ export default function Home() {
           <HeroTitle kicker={pageCopy.heroKicker} words={HEADLINE} highlight={['Growth.']} />
           <Reveal delay={0.1}>
             <p className="lead">
-              {pageCopy.field3}</p>
+              <LinkedText text={pageCopy.field3} /></p>
           </Reveal>
           <Reveal delay={0.15}>
             <div className="hero__actions">
@@ -145,7 +146,7 @@ export default function Home() {
             <SectionHeader
               eyebrow={pageCopy.field11}
               title={pageCopy.field12}
-              intro={pageCopy.field13}
+              intro={<LinkedText text={pageCopy.field13} />}
             />
             <ul className="cinema__chips">
               <li><Clapperboard size={16} aria-hidden="true" /> {pageCopy.field14}</li>

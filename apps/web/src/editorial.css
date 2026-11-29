@@ -1350,12 +1350,14 @@ button:focus-visible {
 .prose li + li {
   margin-top: var(--space-2);
 }
-.prose a {
+.prose a,
+.lead a {
   color: var(--color-accent);
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
-.prose a:hover {
+.prose a:hover,
+.lead a:hover {
   color: var(--color-accent-hover);
 }
 

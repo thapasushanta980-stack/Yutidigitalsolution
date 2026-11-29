@@ -350,3 +350,10 @@ code {
 .image-picker input,.image-picker select{width:100%}
 .image-picker__preview{max-width:120px;max-height:80px;object-fit:contain}
 .review-posts .image-picker{margin-top:4px}
+
+/* Link dialog: same control styling as the Posts screen wherever the dialog renders */
+.review-linkbox label{display:block;margin:16px 0 6px;font-weight:600}
+.review-linkbox input,.review-linkbox select{display:block;margin-top:7px;width:100%;box-sizing:border-box}
+.review-linkbox button{cursor:pointer;border:1px solid #d4d4d8;background:white;border-radius:5px;padding:9px 13px;color:#292933}
+.review-linkbox button.review-primary{background:#5b4be8;color:white;border-color:#5b4be8}
+.review-linkbox button:disabled{opacity:.5;cursor:default}

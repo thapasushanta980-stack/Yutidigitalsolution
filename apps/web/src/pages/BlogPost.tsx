@@ -1,11 +1,12 @@
 import {pageCopies} from '../lib/pageContent.js';
 const pageCopy=pageCopies['blog-post'];
-import { Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { Section, Container, InlineText } from '@yukti/ui';
 import { fetchData } from '../lib/api.js';
 import { Seo } from '../lib/Seo.js';
 import { Breadcrumb } from '../components/Breadcrumb.js';
+import { RouterLink } from '../components/Inline.js';
 import { QueryState } from '../components/QueryState.js';
 import { InsightCard } from '../components/Cards.js';
 import type { InsightSummary } from '../lib/queries.js';
@@ -102,10 +103,6 @@ export default function BlogPost() {
 
 // Blank lines separate blocks; "## " starts a subheading and "- " a list item.
 // Inline [label](href) links render as links inside any block.
-const RouterLink = ({ to, children }: { to: string; children?: React.ReactNode }) => (
-  <Link to={to}>{children}</Link>
-);
-
 export function PostBody({ content }: { content: string }) {
   return (
     <>
