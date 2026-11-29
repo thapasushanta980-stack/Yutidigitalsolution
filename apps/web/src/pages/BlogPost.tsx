@@ -1,8 +1,8 @@
 import {pageCopies} from '../lib/pageContent.js';
 const pageCopy=pageCopies['blog-post'];
-import { useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import { Section, Container } from '@yukti/ui';
+import { Section, Container, InlineText } from '@yukti/ui';
 import { fetchData } from '../lib/api.js';
 import { Seo } from '../lib/Seo.js';
 import { Breadcrumb } from '../components/Breadcrumb.js';
@@ -101,20 +101,25 @@ export default function BlogPost() {
 }
 
 // Blank lines separate blocks; "## " starts a subheading and "- " a list item.
-function PostBody({ content }: { content: string }) {
+// Inline [label](href) links render as links inside any block.
+const RouterLink = ({ to, children }: { to: string; children?: React.ReactNode }) => (
+  <Link to={to}>{children}</Link>
+);
+
+export function PostBody({ content }: { content: string }) {
   return (
     <>
       {content.split(/\n\s*\n/).map((block, i) => {
         const lines = block.trim().split('\n');
-        if (lines[0].startsWith('## ')) return <h2 key={i}>{lines[0].slice(3)}</h2>;
+        if (lines[0].startsWith('## ')) return <h2 key={i}><InlineText text={lines[0].slice(3)} internalLink={RouterLink} /></h2>;
         if (lines.every((l) => l.startsWith('- '))) {
           return (
             <ul key={i}>
-              {lines.map((l) => <li key={l}>{l.slice(2)}</li>)}
+              {lines.map((l) => <li key={l}><InlineText text={l.slice(2)} internalLink={RouterLink} /></li>)}
             </ul>
           );
         }
-        return <p key={i}>{block.trim()}</p>;
+        return <p key={i}><InlineText text={block.trim()} internalLink={RouterLink} /></p>;
       })}
     </>
   );
