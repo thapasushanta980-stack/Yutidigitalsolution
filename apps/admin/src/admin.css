@@ -357,3 +357,8 @@ code {
 .review-linkbox button{cursor:pointer;border:1px solid #d4d4d8;background:white;border-radius:5px;padding:9px 13px;color:#292933}
 .review-linkbox button.review-primary{background:#5b4be8;color:white;border-color:#5b4be8}
 .review-linkbox button:disabled{opacity:.5;cursor:default}
+.review-savebar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border-top:1px solid #d4d4d8;padding:10px 20px;box-shadow:0 -2px 8px rgba(0,0,0,.06)}
+.review-savebar-status{font-weight:600}
+.review-savebar .review-primary{margin-left:auto}
+.review-savebar-space{height:76px}
+@media(max-width:640px){.review-savebar .review-primary{margin-left:0}}
